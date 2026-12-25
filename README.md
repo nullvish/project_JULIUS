@@ -7,7 +7,7 @@ A Discord persona that replies in character, remembers members and searches the 
 **Stack:** n8n, discord.js, OpenAI, Supabase, Postgres, Tavily, Wikipedia
 
 ## Workflow
-![n8n workflow](workflow/Screenshot%2026-12-25%231410.png)
+![n8n workflow](workflow/Screenshot%202026-12-25%20231410.png)
 
 
 ## Setup
